@@ -25,8 +25,8 @@ so it is always up to date with the website.
 ## Screenshots
 
 <p>
-  <img src="https://raw.githubusercontent.com/kuboprotocol/gitmoon-android/main/assets/screenshot-home.png" alt="Home" width="240">
   <img src="https://raw.githubusercontent.com/kuboprotocol/gitmoon-android/main/assets/screenshot-explore.png" alt="Explore" width="240">
+  <img src="https://raw.githubusercontent.com/kuboprotocol/gitmoon-android/main/assets/screenshot-trending.png" alt="Trending repositories" width="240">
   <img src="https://raw.githubusercontent.com/kuboprotocol/gitmoon-android/main/assets/screenshot-signin.png" alt="Sign in" width="240">
 </p>
 
